@@ -34,6 +34,14 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  forui: ^0.17.0
+  forui_hooks: ^0.17.0
+  permission_handler: ^12.0.1
+  lucide_icons_flutter: ^3.1.8
+  another_telephony: ^0.4.1
+  flutter_contacts: ^1.1.9+2
+  intl: ^0.20.2
+  flutter_hooks: ^0.21.3+1
 
 dev_dependencies:
   flutter_test:
